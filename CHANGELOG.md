@@ -2,6 +2,10 @@
 
 本文件记录影响接手、事实源或协作方式的项目级变化。它不是产品发布记录；具体模块进度仍以 `modules/*/STATUS.md` 和 `PROJECT-MANIFEST.json.current_work` 为准。
 
+## 2026-12-23 · 维护与贡献说明
+
+维护者说明了 AI 辅助维护方式、可投入时间与 PR 处理预期。协作流程、许可状态和原型进度均未变更。
+
 ## Unreleased
 
 ### Added
